@@ -1,0 +1,7 @@
+.DS_Store
+.build/
+Super Wispr.app/
+Resources/AppIcon.icns
+Resources/AppIcon.iconset/
+*.xcodeproj
+.swiftpm/
